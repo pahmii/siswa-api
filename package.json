@@ -16,6 +16,6 @@
         "postcss": "^8.1.14"
     },
     "dependencies": {
-        "vuetify": "^2.6.3"
+        "vuetify": "^3.0.0"
     }
 }
